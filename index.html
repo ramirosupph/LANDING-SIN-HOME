@@ -3,17 +3,698 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prompi</title>
+  <title>prompi — Noticias Deportivas de Argentina y el Mundo</title>
+  <meta name="description" content="prompi: Medio digital de noticias deportivas de Argentina. Liga Profesional, Selección Argentina, Copa Libertadores, Fútbol Europeo, Tenis y Básquet.">
+  <meta name="theme-color" content="#111111">
 
-  <!-- Favicon en pestaña del navegador -->
+  <!-- Favicon P Mayúscula en pestaña del navegador -->
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
+  <!-- Tipografía editorial deportiva: Barlow Condensed + Public Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <main class="page-wrapper">
+
+    <!-- ========================================================================
+         ANUNCIO SUPERIOR (DISPLAY LEADERBOARD - SIN ECOMMERCE, SOLO LINK EXTERNO)
+         ======================================================================== -->
+    <div class="ad-top-zone">
+      <div class="container">
+        <a href="https://www.adidas.com.ar/futbol" target="_blank" rel="noopener sponsored" class="ad-banner ad-leaderboard" aria-label="Publicidad externa: Botines Pro Control">
+          <span class="ad-tag">PUBLICIDAD</span>
+          <div class="ad-leaderboard-body">
+            <img src="assets/ad-cleats.jpg" alt="Botines de fútbol de competición" class="ad-thumb-wide">
+            <div class="ad-copy">
+              <span class="ad-brand">PREDATOR SERIES · NUEVA TEMPORADA</span>
+              <strong class="ad-headline">Precisión milimétrica en césped natural y sintético. Conocé la línea oficial 2026.</strong>
+            </div>
+            <span class="ad-cta-link">Visitar sitio oficial &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         SELLO EDITORIAL DE APERTURA (SIN HEADER NI MENÚ DE NAVEGACIÓN)
+         ======================================================================== -->
+    <div class="container">
+      <div class="edition-strip">
+        <div class="brand-stamp" aria-label="prompi">
+          <span class="brand-mark-p">P</span>
+          <span class="brand-wordmark">prompi</span>
+        </div>
+
+        <div class="ticker-strip" aria-label="Marcadores del día">
+          <span class="ticker-label">MARCADOR EN VIVO</span>
+          <div class="ticker-items">
+            <span class="ticker-item"><b>FINAL</b> · River 2 - 1 Talleres</span>
+            <span class="ticker-sep">|</span>
+            <span class="ticker-item"><b>FINAL</b> · Vélez 1 - 0 Huracán</span>
+            <span class="ticker-sep">|</span>
+            <span class="ticker-item ticker-live"><b>4°C</b> · Instituto 88 - 86 Quimsa</span>
+          </div>
+        </div>
+
+        <div class="edition-date">
+          <span>MIÉRCOLES 2 DE DICIEMBRE DE 2026</span>
+          <span class="edition-city">BUENOS AIRES, ARGENTINA</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         PORTADA PRINCIPAL: NOTICIA GRANDE + 2 SECUNDARIAS + TABLA & ANUNCIO LATERAL
+         ======================================================================== -->
+    <section class="container section-frontpage" aria-label="Portada de noticias">
+      <div class="frontpage-grid">
+
+        <!-- COLUMNA PRINCIPAL: NOTICIA 1 (GRANDE PRINCIPAL) -->
+        <article class="news-card news-lead" data-story="1">
+          <a href="#nota-1" class="news-link">
+            <div class="news-media media-lead">
+              <img src="assets/news-seleccion.jpg" alt="Selección Argentina jugando en estadio nocturno" class="news-img img-top-focus">
+            </div>
+            <div class="news-body">
+              <span class="news-section-tag">SELECCIÓN ARGENTINA</span>
+              <h1 class="news-title title-lead">
+                Scaloni prueba un tridente inédito en Ezeiza para cerrar el año invicto ante su gente en el Monumental
+              </h1>
+              <p class="news-subtitle subtitle-lead">
+                El cuerpo técnico ensayó con Julián Álvarez, Lautaro Martínez y Lionel Messi juntos desde el arranque en el último entrenamiento previo a la doble jornada.
+              </p>
+              <span class="news-meta">Por Redacción prompi · Hace 18 min</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- COLUMNA CENTRAL: NOTICIA 2 Y NOTICIA 3 (SECUNDARIAS DESTACADAS) -->
+        <div class="frontpage-secondary-col">
+          <article class="news-card news-medium" data-story="2">
+            <a href="#nota-2" class="news-link">
+              <div class="news-media media-16x10">
+                <img src="assets/news-river.jpg" alt="Estadio Más Monumental colmado durante partido de River Plate" class="news-img">
+              </div>
+              <div class="news-body">
+                <span class="news-section-tag">FÚTBOL · LIGA PROFESIONAL</span>
+                <h2 class="news-title title-medium">
+                  River acelera por dos refuerzos de jerarquía antes del cierre del libro de pases
+                </h2>
+                <p class="news-subtitle">
+                  La secretaría técnica abrió conversaciones formales por un volante mixto y un lateral izquierdo que actúan en el fútbol brasileño.
+                </p>
+              </div>
+            </a>
+          </article>
+
+          <article class="news-card news-medium" data-story="3">
+            <a href="#nota-3" class="news-link">
+              <div class="news-media media-16x10">
+                <img src="assets/news-boca.jpg" alt="Plantel de Boca Juniors en partido oficial" class="news-img">
+              </div>
+              <div class="news-body">
+                <span class="news-section-tag">FÚTBOL · LIGA PROFESIONAL</span>
+                <h2 class="news-title title-medium">
+                  Boca recupera piezas clave en la defensa para visitar a Rosario Central en Arroyito
+                </h2>
+                <p class="news-subtitle">
+                  Tras superar molestias musculares, la zaga central trabajó a la par del grupo y volvería al once titular el domingo por la noche.
+                </p>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <!-- SIDEBAR DERECHO: TABLA DE POSICIONES / RESULTADOS + ANUNCIO LATERAL -->
+        <aside class="frontpage-sidebar">
+          <!-- Widget Tabla de Posiciones & Resultados -->
+          <div class="standings-widget" aria-label="Tabla de posiciones y resultados">
+            <div class="widget-header">
+              <span class="widget-kicker">TORNEO LOCAL</span>
+              <h3 class="widget-title">Liga Profesional</h3>
+              <div class="widget-tabs" role="tablist">
+                <button type="button" class="widget-tab active" data-panel="posiciones" role="tab" aria-selected="true">Posiciones</button>
+                <button type="button" class="widget-tab" data-panel="resultados" role="tab" aria-selected="false">Fecha 25</button>
+              </div>
+            </div>
+
+            <!-- Panel Posiciones -->
+            <div class="widget-panel active" id="panel-posiciones">
+              <table class="standings-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th class="col-team">Equipo</th>
+                    <th>PJ</th>
+                    <th>DG</th>
+                    <th>PTS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="zone-lib">
+                    <td class="pos">1</td>
+                    <td class="col-team">Vélez Sarsfield</td>
+                    <td>25</td>
+                    <td>+21</td>
+                    <td class="pts">51</td>
+                  </tr>
+                  <tr class="zone-lib">
+                    <td class="pos">2</td>
+                    <td class="col-team">Racing Club</td>
+                    <td>25</td>
+                    <td>+18</td>
+                    <td class="pts">48</td>
+                  </tr>
+                  <tr class="zone-lib">
+                    <td class="pos">3</td>
+                    <td class="col-team">River Plate</td>
+                    <td>25</td>
+                    <td>+16</td>
+                    <td class="pts">46</td>
+                  </tr>
+                  <tr class="zone-sud">
+                    <td class="pos">4</td>
+                    <td class="col-team">Talleres (C)</td>
+                    <td>25</td>
+                    <td>+12</td>
+                    <td class="pts">44</td>
+                  </tr>
+                  <tr class="zone-sud">
+                    <td class="pos">5</td>
+                    <td class="col-team">Huracán</td>
+                    <td>25</td>
+                    <td>+11</td>
+                    <td class="pts">43</td>
+                  </tr>
+                  <tr class="zone-sud">
+                    <td class="pos">6</td>
+                    <td class="col-team">Boca Juniors</td>
+                    <td>25</td>
+                    <td>+9</td>
+                    <td class="pts">41</td>
+                  </tr>
+                  <tr>
+                    <td class="pos">7</td>
+                    <td class="col-team">Independiente</td>
+                    <td>25</td>
+                    <td>+7</td>
+                    <td class="pts">39</td>
+                  </tr>
+                  <tr>
+                    <td class="pos">8</td>
+                    <td class="col-team">Estudiantes LP</td>
+                    <td>25</td>
+                    <td>+5</td>
+                    <td class="pts">37</td>
+                  </tr>
+                  <tr>
+                    <td class="pos">9</td>
+                    <td class="col-team">Rosario Central</td>
+                    <td>25</td>
+                    <td>+2</td>
+                    <td class="pts">34</td>
+                  </tr>
+                  <tr>
+                    <td class="pos">10</td>
+                    <td class="col-team">San Lorenzo</td>
+                    <td>25</td>
+                    <td>0</td>
+                    <td class="pts">32</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="standings-legend">
+                <span><i class="dot-lib"></i> Libertadores</span>
+                <span><i class="dot-sud"></i> Sudamericana</span>
+              </div>
+            </div>
+
+            <!-- Panel Resultados -->
+            <div class="widget-panel" id="panel-resultados">
+              <ul class="results-list">
+                <li class="result-row">
+                  <span class="res-status">FINAL</span>
+                  <div class="res-match">
+                    <span>River Plate</span>
+                    <strong class="res-score">2 - 1</strong>
+                    <span>Talleres</span>
+                  </div>
+                </li>
+                <li class="result-row">
+                  <span class="res-status">FINAL</span>
+                  <div class="res-match">
+                    <span>Vélez</span>
+                    <strong class="res-score">1 - 0</strong>
+                    <span>Huracán</span>
+                  </div>
+                </li>
+                <li class="result-row">
+                  <span class="res-status">FINAL</span>
+                  <div class="res-match">
+                    <span>Racing Club</span>
+                    <strong class="res-score">3 - 1</strong>
+                    <span>Estudiantes</span>
+                  </div>
+                </li>
+                <li class="result-row">
+                  <span class="res-status">HOY 21:30</span>
+                  <div class="res-match">
+                    <span>Rosario Central</span>
+                    <strong class="res-score">vs</strong>
+                    <span>Boca Juniors</span>
+                  </div>
+                </li>
+                <li class="result-row">
+                  <span class="res-status">DOM 19:15</span>
+                  <div class="res-match">
+                    <span>Independiente</span>
+                    <strong class="res-score">vs</strong>
+                    <span>San Lorenzo</span>
+                  </div>
+                </li>
+                <li class="result-row">
+                  <span class="res-status">LUN 20:00</span>
+                  <div class="res-match">
+                    <span>Belgrano</span>
+                    <strong class="res-score">vs</strong>
+                    <span>Lanús</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Anuncio Lateral 1 (Al costado) -->
+          <a href="https://www.flow.com.ar/pack-futbol" target="_blank" rel="noopener sponsored" class="ad-banner ad-sidebar-box" aria-label="Publicidad externa: Pack Deportes en Vivo">
+            <span class="ad-tag">PUBLICIDAD</span>
+            <div class="ad-sidebar-content ad-dark-service">
+              <span class="ad-service-kicker">TELEVISIÓN Y STREAMING</span>
+              <strong class="ad-service-title">Viví toda la Liga Profesional y las Copas en Full HD sin cortes</strong>
+              <p class="ad-service-desc">Activá tu señal deportiva desde cualquier dispositivo conectado en Argentina.</p>
+              <span class="ad-cta-box">Conocer servicio &rarr;</span>
+            </div>
+          </a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         BLOQUE MEDIO DE NOTICIAS (3 FORMATOS DIFERENTES: NOTICIAS 4, 5 Y 6)
+         ======================================================================== -->
+    <section class="container section-mid-band" aria-label="Más noticias destacadas">
+      <div class="band-divider">
+        <span class="band-label">ACTUALIDAD · FÚTBOL INTERNACIONAL Y TENIS</span>
+      </div>
+
+      <div class="mid-asymmetric-grid">
+        <!-- NOTICIA 4 -->
+        <article class="news-card news-feature-wide" data-story="4">
+          <a href="#nota-4" class="news-link">
+            <div class="news-media media-16x9">
+              <img src="assets/news-racing.jpg" alt="Estadio Presidente Perón de Racing Club" class="news-img">
+            </div>
+            <div class="news-body">
+              <span class="news-section-tag">COPA LIBERTADORES</span>
+              <h2 class="news-title title-large-alt">
+                Racing defendió la ventaja en Avellaneda y se metió entre los cuatro mejores del continente
+              </h2>
+              <p class="news-subtitle">
+                Con un Cilindro colmado de bote a bote, la Academia sostuvo el cero en el complemento y espera rival brasileño en semifinales.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- NOTICIA 5 -->
+        <article class="news-card news-mid-col" data-story="5">
+          <a href="#nota-5" class="news-link">
+            <div class="news-media media-16x10">
+              <img src="assets/news-europa.jpg" alt="Estadio de Anfield en la Premier League" class="news-img">
+            </div>
+            <div class="news-body">
+              <span class="news-section-tag">FÚTBOL EUROPEO</span>
+              <h2 class="news-title title-medium">
+                Mac Allister y Dibu Martínez brillaron en otra jornada vibrante de la Premier League
+              </h2>
+              <p class="news-subtitle">
+                El mediocampista manejó los tiempos del triunfo en Anfield y el arquero marplatense respondió con tres tapadas decisivas.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- NOTICIA 6 -->
+        <article class="news-card news-mid-col" data-story="6">
+          <a href="#nota-6" class="news-link">
+            <div class="news-media media-16x10">
+              <img src="assets/news-tenis.jpg" alt="Francisco Cerúndolo jugando en polvo de ladrillo" class="news-img img-top-focus">
+            </div>
+            <div class="news-body">
+              <span class="news-section-tag">TENIS · ATP TOUR</span>
+              <h2 class="news-title title-medium">
+                Francisco Cerúndolo dio el golpe en polvo de ladrillo y avanzó a semifinales
+              </h2>
+              <p class="news-subtitle">
+                El tenista porteño remontó un set adverso con un revés agresivo y mañana enfrentará al segundo favorito del cuadro.
+              </p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         ANUNCIO HORIZONTAL ENTRE NOTICIAS (IN-FEED BANNER - SIN ECOMMERCE)
+         ======================================================================== -->
+    <div class="container ad-infeed-zone">
+      <a href="https://www.garmin.com/es-AR/c/sports-fitness/running-smartwatches/" target="_blank" rel="noopener sponsored" class="ad-banner ad-infeed-banner" aria-label="Publicidad externa: Reloj Deportivo GPS">
+        <span class="ad-tag">PUBLICIDAD</span>
+        <div class="ad-infeed-inner">
+          <div class="ad-infeed-text">
+            <span class="ad-brand">FORERUNNER SERIES · ENTRENAMIENTO INTELIGENTE</span>
+            <strong class="ad-infeed-title">Medí tu ritmo cardíaco, distancia por GPS y recuperación tras cada partido o sesión.</strong>
+          </div>
+          <img src="assets/ad-watch.jpg" alt="Reloj GPS multideporte" class="ad-infeed-img">
+          <span class="ad-cta-link">Explorar modelo &rarr;</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- ========================================================================
+         GRILLA INFERIOR ASIMÉTRICA: BLOQUE OSCURO + FILAS HORIZONTALES + SIDEBAR
+         (NOTICIAS 7, 8, 9, 10 + ANUNCIO LATERAL 2)
+         ======================================================================== -->
+    <section class="container section-lower-grid" aria-label="Polideportivo y fútbol argentino">
+      <div class="lower-layout">
+
+        <!-- COLUMNA PRINCIPAL IZQUIERDA (8 COLS) -->
+        <div class="lower-main-col">
+
+          <!-- NOTICIA 7: BLOQUE DESTACADO OSCURO (BÁSQUET) -->
+          <article class="news-card news-spotlight-dark" data-story="7">
+            <a href="#nota-7" class="news-link spotlight-flex">
+              <div class="spotlight-media">
+                <img src="assets/news-basquet.jpg" alt="Partido de básquet profesional volcada" class="news-img img-top-focus">
+              </div>
+              <div class="spotlight-body">
+                <span class="news-section-tag tag-light-red">BÁSQUET · LIGA NACIONAL</span>
+                <h2 class="news-title title-spotlight">
+                  Instituto y Quimsa reeditaron un duelo de playoffs en Córdoba con un cierre para el infarto
+                </h2>
+                <p class="news-subtitle subtitle-light">
+                  Un triple desde la esquina a cuatro segundos de la chicharra selló el 88-86 definitivo ante un Ángel Sandrín colmado.
+                </p>
+                <span class="news-meta meta-light">Crónica en Córdoba · Por Redacción prompi</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- BLOQUES HORIZONTALES COMPACTOS (NOTICIAS 8 Y 9) -->
+          <div class="horizontal-list">
+            <!-- NOTICIA 8 -->
+            <article class="news-card news-horizontal" data-story="8">
+              <a href="#nota-8" class="news-link horizontal-flex">
+                <div class="horizontal-media">
+                  <img src="assets/news-ascenso.jpg" alt="Hinchada y festejo en el Estadio La Ciudadela de Tucumán" class="news-img">
+                </div>
+                <div class="horizontal-body">
+                  <span class="news-section-tag">ASCENSO · PRIMERA NACIONAL</span>
+                  <h2 class="news-title title-horizontal">
+                    San Martín de Tucumán se hizo fuerte en La Ciudadela y quedó como único escolta de la zona
+                  </h2>
+                  <p class="news-subtitle">
+                    Con dos goles en el segundo tiempo, el conjunto tucumano estiró a siete partidos su invicto como local y mete presión en la cima.
+                  </p>
+                </div>
+              </a>
+            </article>
+
+            <!-- NOTICIA 9 -->
+            <article class="news-card news-horizontal" data-story="9">
+              <a href="#nota-9" class="news-link horizontal-flex">
+                <div class="horizontal-media">
+                  <img src="assets/news-rojo.jpg" alt="Estadio Libertadores de América de Independiente" class="news-img">
+                </div>
+                <div class="horizontal-body">
+                  <span class="news-section-tag">FÚTBOL · LIGA PROFESIONAL</span>
+                  <h2 class="news-title title-horizontal">
+                    Independiente ajusta la pelota parada antes de recibir a San Lorenzo en Avellaneda
+                  </h2>
+                  <p class="news-subtitle">
+                    El entrenador dedicó la mañana en Villa Domínico a ensayar marcas en córners defensivos y variantes en ataque por las bandas.
+                  </p>
+                </div>
+              </a>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- SIDEBAR DERECHO INFERIOR (4 COLS): ANUNCIO LATERAL 2 + NOTICIA 10 -->
+        <aside class="lower-sidebar-col">
+          <!-- Anuncio Lateral 2 (Al costado) -->
+          <a href="https://www.ypf.com/productosyservicios/Paginas/Infinia.aspx" target="_blank" rel="noopener sponsored" class="ad-banner ad-sidebar-service" aria-label="Publicidad externa: Combustible y Ruta">
+            <span class="ad-tag">PUBLICIDAD</span>
+            <div class="ad-service-card">
+              <span class="ad-brand">ASISTENCIA EN RUTA 24 HS</span>
+              <strong class="ad-service-headline">Viajá a alentar a tu equipo en cualquier provincia con cobertura total</strong>
+              <p class="ad-service-note">Auxilio mecánico y traslado inmediato en todo el país. Cotización online sin costo.</p>
+              <span class="ad-cta-link">Ver cobertura &rarr;</span>
+            </div>
+          </a>
+
+          <!-- NOTICIA 10 (TARJETA VERTICAL COMPACTA) -->
+          <article class="news-card news-compact-vertical" data-story="10">
+            <a href="#nota-10" class="news-link">
+              <div class="news-media media-16x10">
+                <img src="assets/news-sub20.jpg" alt="Selección Argentina Sub-20" class="news-img img-top-focus">
+              </div>
+              <div class="news-body">
+                <span class="news-section-tag">SELECCIÓN ARGENTINA · SUB-20</span>
+                <h2 class="news-title title-compact">
+                  La Sub-20 inicia una nueva semana de amistosos preparatorios en el predio de Ezeiza
+                </h2>
+                <p class="news-subtitle">
+                  Tres juveniles que ya sumaron minutos este semestre en Primera División integran la lista de citados para los ensayos.
+                </p>
+              </div>
+            </a>
+          </article>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         CIERRE DE PORTADA: NOTICIAS 11 Y 12 (TENIS COPA DAVIS + AUTOMOVILISMO F1)
+         ======================================================================== -->
+    <section class="container section-closing-band" aria-label="Otras disciplinas">
+      <div class="band-divider">
+        <span class="band-label">TENIS &amp; AUTOMOVILISMO</span>
+      </div>
+
+      <div class="closing-two-grid">
+        <!-- NOTICIA 11 -->
+        <article class="news-card news-closing-card" data-story="11">
+          <a href="#nota-11" class="news-link horizontal-flex">
+            <div class="closing-media">
+              <img src="assets/news-davis.jpg" alt="Cancha central del Buenos Aires Lawn Tennis Club" class="news-img">
+            </div>
+            <div class="closing-body">
+              <span class="news-section-tag">TENIS · COPA DAVIS</span>
+              <h2 class="news-title title-horizontal">
+                Argentina ya tiene sede y superficie confirmadas para la próxima serie de local en Palermo
+              </h2>
+              <p class="news-subtitle">
+                El capitán nacional celebrará la vuelta al polvo de ladrillo al aire libre en el Buenos Aires Lawn Tennis Club.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- NOTICIA 12 -->
+        <article class="news-card news-closing-card" data-story="12">
+          <a href="#nota-12" class="news-link horizontal-flex">
+            <div class="closing-media">
+              <img src="assets/news-f1.jpg" alt="Monoplaza en pista durante pruebas de velocidad" class="news-img">
+            </div>
+            <div class="closing-body">
+              <span class="news-section-tag">AUTOMOVILISMO · FÓRMULA 1</span>
+              <h2 class="news-title title-horizontal">
+                Colapinto completó pruebas aerodinámicas clave y apunta a meterse entre los diez mejores
+              </h2>
+              <p class="news-subtitle">
+                El piloto bonaerense marcó buenos parciales en el segundo sector con compuesto medio y confía en el ritmo de carrera.
+              </p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       MODAL DE LECTURA EDITORIAL (AL CLICKEAR CUALQUIER NOTICIA)
+       ========================================================================== -->
+  <div class="article-modal" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="article-modal-backdrop" id="modal-backdrop"></div>
+    <div class="article-modal-dialog">
+      <button type="button" class="modal-close-btn" id="modal-close" aria-label="Cerrar nota">&times;</button>
+      <span class="news-section-tag" id="modal-section">SECCIÓN</span>
+      <h2 class="modal-headline" id="modal-title">Título de la nota</h2>
+      <p class="modal-subhead" id="modal-subtitle">Subtítulo editorial</p>
+      <div class="modal-byline" id="modal-meta">Por Redacción prompi · Buenos Aires</div>
+      <div class="modal-image-wrap">
+        <img src="" alt="" id="modal-img" class="modal-img">
+      </div>
+      <div class="modal-prose" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER COMPLETO DE MEDIO DE COMUNICACIÓN:
+       LOGO P MAYÚSCULA, REDES SOCIALES, 7 SECCIONES DIVIDIDAS Y DERECHOS
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Fila Superior del Footer: Identidad prompi + Redes Sociales -->
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <div class="brand-stamp brand-stamp-footer">
+            <span class="brand-mark-p">P</span>
+            <span class="brand-wordmark brand-wordmark-white">prompi</span>
+          </div>
+          <p class="footer-tagline">
+            Diario deportivo digital de la República Argentina. Cobertura diaria de fútbol local, internacional, tenis, básquet y automovilismo.
+          </p>
+        </div>
+
+        <div class="footer-socials" aria-label="Redes sociales de prompi">
+          <span class="footer-social-label">SEGUINOS EN</span>
+          <div class="social-links-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram de prompi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="X Twitter de prompi">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X / Twitter</span>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="YouTube de prompi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"/></svg>
+              <span>YouTube</span>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="TikTok de prompi">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <span>TikTok</span>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Facebook de prompi">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fila Media del Footer: 7 Secciones Divididas + Institucional -->
+      <div class="footer-sections-grid" aria-label="Secciones del diario">
+        <div class="footer-col">
+          <h4 class="footer-col-title">1. Liga Profesional</h4>
+          <ul>
+            <li><a href="#nota-2" class="footer-story-trigger" data-story="2">River Plate</a></li>
+            <li><a href="#nota-3" class="footer-story-trigger" data-story="3">Boca Juniors</a></li>
+            <li><a href="#nota-9" class="footer-story-trigger" data-story="9">Independiente</a></li>
+            <li><a href="#panel-posiciones">Tabla de Posiciones</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">2. Selección Argentina</h4>
+          <ul>
+            <li><a href="#nota-1" class="footer-story-trigger" data-story="1">Eliminatorias</a></li>
+            <li><a href="#nota-10" class="footer-story-trigger" data-story="10">Juveniles Sub-20</a></li>
+            <li><a href="#nota-1" class="footer-story-trigger" data-story="1">Predio Ezeiza</a></li>
+            <li><a href="#nota-1" class="footer-story-trigger" data-story="1">Agenda Albiceleste</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">3. Copas Internacionales</h4>
+          <ul>
+            <li><a href="#nota-4" class="footer-story-trigger" data-story="4">Copa Libertadores</a></li>
+            <li><a href="#nota-4" class="footer-story-trigger" data-story="4">Copa Sudamericana</a></li>
+            <li><a href="#nota-4" class="footer-story-trigger" data-story="4">Racing Club</a></li>
+            <li><a href="#nota-2" class="footer-story-trigger" data-story="2">Mercado de Pases</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">4. Fútbol Europeo</h4>
+          <ul>
+            <li><a href="#nota-5" class="footer-story-trigger" data-story="5">Premier League</a></li>
+            <li><a href="#nota-5" class="footer-story-trigger" data-story="5">Argentinos en Europa</a></li>
+            <li><a href="#nota-5" class="footer-story-trigger" data-story="5">Champions League</a></li>
+            <li><a href="#nota-5" class="footer-story-trigger" data-story="5">LaLiga y Serie A</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">5. Ascenso</h4>
+          <ul>
+            <li><a href="#nota-8" class="footer-story-trigger" data-story="8">Primera Nacional</a></li>
+            <li><a href="#nota-8" class="footer-story-trigger" data-story="8">San Martín (T)</a></li>
+            <li><a href="#nota-8" class="footer-story-trigger" data-story="8">B Metropolitana</a></li>
+            <li><a href="#nota-8" class="footer-story-trigger" data-story="8">Torneo Federal A</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">6. Tenis</h4>
+          <ul>
+            <li><a href="#nota-6" class="footer-story-trigger" data-story="6">ATP Tour</a></li>
+            <li><a href="#nota-11" class="footer-story-trigger" data-story="11">Copa Davis</a></li>
+            <li><a href="#nota-6" class="footer-story-trigger" data-story="6">Tenistas Argentinos</a></li>
+            <li><a href="#nota-11" class="footer-story-trigger" data-story="11">Buenos Aires Lawn</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">7. Básquet &amp; Motores</h4>
+          <ul>
+            <li><a href="#nota-7" class="footer-story-trigger" data-story="7">Liga Nacional (LNB)</a></li>
+            <li><a href="#nota-7" class="footer-story-trigger" data-story="7">Instituto y Quimsa</a></li>
+            <li><a href="#nota-12" class="footer-story-trigger" data-story="12">Fórmula 1</a></li>
+            <li><a href="#nota-12" class="footer-story-trigger" data-story="12">Turismo Carretera</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fila Inferior Legal y Copyright -->
+      <div class="footer-legal-bar">
+        <div class="legal-links">
+          <a href="#redaccion" class="legal-link" data-legal="redaccion">Redacción</a>
+          <a href="#publicidad" class="legal-link" data-legal="publicidad">Publicidad y Media Kit</a>
+          <a href="#terminos" class="legal-link" data-legal="terminos">Términos y Condiciones</a>
+          <a href="#privacidad" class="legal-link" data-legal="privacidad">Política de Privacidad</a>
+          <a href="#contacto" class="legal-link" data-legal="contacto">Contacto Comercial</a>
+        </div>
+        <div class="copyright-block">
+          <p>&copy; 2026 <strong>prompi</strong> Medios Deportivos S.A. Todos los derechos reservados.</p>
+          <p class="copyright-sub">Propietario: prompi Medios Deportivos S.A. · Redacción Central: Av. Corrientes 1420, C1042AAP, Ciudad Autónoma de Buenos Aires, República Argentina · Registro DNDA N° 5492018.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>

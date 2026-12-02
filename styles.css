@@ -1,4 +1,32 @@
-/* Hoja de estilos limpia - Lista para construir desde cero */
+/* ==========================================================================
+   PROMPI - MEDIO DIGITAL DE NOTICIAS DEPORTIVAS (ARGENTINA)
+   Estética editorial deportiva auténtica:
+   - Tipografía: Barlow Condensed (Titulares) + Public Sans (Cuerpo) + JetBrains Mono (Tablas/Marcadores)
+   - Paleta: Tinta Negra (#111111), Papel Prensa (#F3F3F0), Blanco (#FFFFFF), Rojo Prensa (#C8102E)
+   - Cero encabezados/menús superiores, cero tarjetas SaaS redondeadas, cero e-commerce
+   ========================================================================== */
+
+:root {
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Public Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-ink: #111111;
+  --color-ink-soft: #3F3F3C;
+  --color-ink-muted: #6E6E68;
+  --color-paper: #F3F3F0;
+  --color-white: #FFFFFF;
+  --color-rule: #D9D9D3;
+  --color-rule-dark: #2C2C2A;
+
+  --color-press-red: #C8102E;
+  --color-press-red-dark: #A10B23;
+  --color-pitch-green: #0B6E4F;
+  --color-copa-blue: #0052A5;
+
+  --radius-sharp: 2px;
+}
+
 *,
 *::before,
 *::after {
@@ -7,8 +35,1149 @@
   padding: 0;
 }
 
-html,
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
 body {
-  min-height: 100%;
-  background-color: #FFFFFF;
+  font-family: var(--font-body);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.page-wrapper {
+  padding-bottom: 48px;
+}
+
+/* ==========================================================================
+   ANUNCIOS DISPLAY (SIN ECOMMERCE, SOLO REDIRECCIÓN EXTERNA)
+   ========================================================================== */
+.ad-top-zone {
+  background-color: #E8E8E4;
+  border-bottom: 1px solid var(--color-rule);
+  padding: 12px 0;
+}
+
+.ad-banner {
+  display: block;
+  position: relative;
+  border: 1px solid #CCCCC5;
+  background-color: var(--color-white);
+  transition: border-color 0.15s ease;
+}
+
+.ad-banner:hover {
+  border-color: var(--color-ink);
+}
+
+.ad-tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #2A2A28;
+  color: #D0D0CA;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 6px;
+  z-index: 2;
+}
+
+.ad-leaderboard {
+  max-width: 970px;
+  margin: 0 auto;
+}
+
+.ad-leaderboard-body {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px 8px 8px;
+  min-height: 76px;
+}
+
+.ad-thumb-wide {
+  width: 130px;
+  height: 62px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.ad-copy {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ad-brand {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-press-red);
+}
+
+.ad-headline {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-ink);
+}
+
+.ad-cta-link {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-press-red);
+  padding-bottom: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   FRANJA EDITORIAL DE APERTURA (SIN HEADER NI MENÚ)
+   ========================================================================== */
+.edition-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 12px 0;
+  margin-top: 14px;
+  margin-bottom: 18px;
+  border-top: 3px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-rule);
+  background-color: transparent;
+}
+
+.brand-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.brand-mark-p {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background-color: var(--color-press-red);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+  border-bottom: 3px solid var(--color-ink);
+}
+
+.brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--color-ink);
+  text-transform: lowercase;
+}
+
+.brand-wordmark-white {
+  color: var(--color-white);
+}
+
+.ticker-strip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--color-ink-soft);
+}
+
+.ticker-label {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.ticker-items {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.ticker-item b {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-ink-muted);
+}
+
+.ticker-live b {
+  color: var(--color-press-red);
+}
+
+.ticker-sep {
+  color: var(--color-rule);
+}
+
+.edition-date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-ink-muted);
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.edition-city {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+/* ==========================================================================
+   SISTEMA DE NOTICIAS EDITORIAL
+   ========================================================================== */
+.news-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-rule);
+}
+
+.news-link {
+  display: block;
+  height: 100%;
+}
+
+.news-media {
+  position: relative;
+  overflow: hidden;
+  background-color: #1E1E1C;
+}
+
+.media-lead {
+  aspect-ratio: 16 / 10;
+}
+
+.media-16x10 {
+  aspect-ratio: 16 / 10;
+}
+
+.media-16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.news-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.img-top-focus {
+  object-position: center 22%;
+}
+
+.news-card:hover .news-img {
+  transform: scale(1.025);
+}
+
+.news-body {
+  padding: 14px 16px 16px;
+}
+
+.news-section-tag {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-press-red);
+  margin-bottom: 6px;
+}
+
+.news-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.07;
+  letter-spacing: -0.005em;
+  margin-bottom: 8px;
+}
+
+.news-card:hover .news-title {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.news-subtitle {
+  font-size: 14px;
+  color: var(--color-ink-soft);
+  line-height: 1.42;
+}
+
+.news-meta {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   PORTADA PRINCIPAL (12 COLUMNAS: LEAD + 2 SECUNDARIAS + SIDEBAR TABLA/AD)
+   ========================================================================== */
+.frontpage-grid {
+  display: grid;
+  grid-template-columns: 5.5fr 3.5fr 3fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.news-lead .news-body {
+  padding: 18px 20px 22px;
+}
+
+.title-lead {
+  font-size: clamp(32px, 3.1vw, 44px);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.subtitle-lead {
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--color-ink-soft);
+}
+
+.frontpage-secondary-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title-medium {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   SIDEBAR DERECHO: TABLA DE POSICIONES & RESULTADOS + ANUNCIO LATERAL 1
+   ========================================================================== */
+.frontpage-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.standings-widget {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-rule);
+  border-top: 3px solid var(--color-ink);
+}
+
+.widget-header {
+  padding: 12px 14px 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.widget-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-press-red);
+  letter-spacing: 0.06em;
+}
+
+.widget-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--color-ink);
+  margin-bottom: 8px;
+}
+
+.widget-tabs {
+  display: flex;
+  gap: 0;
+}
+
+.widget-tab {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 7px 6px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+  cursor: pointer;
+}
+
+.widget-tab.active {
+  color: var(--color-ink);
+  border-bottom-color: var(--color-press-red);
+}
+
+.widget-panel {
+  display: none;
+}
+
+.widget-panel.active {
+  display: block;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.standings-table th {
+  text-align: center;
+  padding: 7px 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-ink-muted);
+  border-bottom: 1px solid var(--color-rule);
+  background-color: #FAF9F6;
+}
+
+.standings-table th.col-team,
+.standings-table td.col-team {
+  text-align: left;
+  padding-left: 8px;
+}
+
+.standings-table td {
+  text-align: center;
+  padding: 6px 6px;
+  border-bottom: 1px solid #EDEDEA;
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-table td.pos {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+  border-left: 3px solid transparent;
+}
+
+.standings-table tr.zone-lib td.pos {
+  border-left-color: var(--color-pitch-green);
+  color: var(--color-pitch-green);
+}
+
+.standings-table tr.zone-sud td.pos {
+  border-left-color: var(--color-copa-blue);
+  color: var(--color-copa-blue);
+}
+
+.standings-table td.col-team {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.standings-table td.pts {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.standings-legend {
+  display: flex;
+  gap: 14px;
+  padding: 8px 12px;
+  font-size: 10px;
+  color: var(--color-ink-muted);
+  background-color: #FAF9F6;
+}
+
+.standings-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot-lib,
+.dot-sud {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+}
+
+.dot-lib {
+  background-color: var(--color-pitch-green);
+}
+
+.dot-sud {
+  background-color: var(--color-copa-blue);
+}
+
+/* Resultados Tab */
+.results-list {
+  list-style: none;
+}
+
+.result-row {
+  padding: 9px 12px;
+  border-bottom: 1px solid #EDEDEA;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.res-status {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-press-red);
+}
+
+.res-match {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.res-match span:first-child {
+  text-align: right;
+}
+
+.res-match span:last-child {
+  text-align: left;
+}
+
+.res-score {
+  font-family: var(--font-mono);
+  background-color: var(--color-paper);
+  padding: 2px 6px;
+  font-size: 12px;
+  border: 1px solid var(--color-rule);
+}
+
+/* Anuncio Lateral 1 */
+.ad-dark-service {
+  background-color: #14171C;
+  color: var(--color-white);
+  padding: 22px 18px 18px;
+}
+
+.ad-service-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: #E5A93C;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.ad-service-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.08;
+  margin-bottom: 8px;
+}
+
+.ad-service-desc {
+  font-size: 13px;
+  color: #B4B8C0;
+  margin-bottom: 14px;
+}
+
+.ad-cta-box {
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   FRANJA MEDIA ASIMÉTRICA (NOTICIAS 4, 5, 6)
+   ========================================================================== */
+.band-divider {
+  margin: 26px 0 14px;
+  border-top: 2px solid var(--color-ink);
+  padding-top: 6px;
+}
+
+.band-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-ink);
+}
+
+.mid-asymmetric-grid {
+  display: grid;
+  grid-template-columns: 5fr 3.5fr 3.5fr;
+  gap: 16px;
+}
+
+.title-large-alt {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   ANUNCIO IN-FEED HORIZONTAL (ENTRE NOTICIAS)
+   ========================================================================== */
+.ad-infeed-zone {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.ad-infeed-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 20px;
+  background-color: #FAF9F6;
+}
+
+.ad-infeed-text {
+  flex: 1;
+}
+
+.ad-infeed-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-ink);
+  margin-top: 2px;
+}
+
+.ad-infeed-img {
+  width: 140px;
+  height: 70px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--color-rule);
+}
+
+/* ==========================================================================
+   GRILLA INFERIOR (8 COLS + 4 COLS: BLOQUE OSCURO + HORIZONTALES + SIDEBAR)
+   ========================================================================== */
+.section-lower-grid {
+  margin-top: 20px;
+}
+
+.lower-layout {
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.lower-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Bloque oscuro destacado (Noticia 7) */
+.news-spotlight-dark {
+  background-color: #161615;
+  border-color: #161615;
+  color: var(--color-white);
+}
+
+.spotlight-flex {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.spotlight-media {
+  min-height: 240px;
+  overflow: hidden;
+}
+
+.spotlight-body {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tag-light-red {
+  color: #FF5967;
+}
+
+.title-spotlight {
+  font-size: 29px;
+  font-weight: 800;
+  color: var(--color-white);
+}
+
+.subtitle-light {
+  color: #C7C7C1;
+}
+
+.meta-light {
+  color: #8E8E87;
+}
+
+/* Lista horizontal (Noticias 8 y 9) */
+.horizontal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.horizontal-flex {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.horizontal-media {
+  height: 155px;
+  overflow: hidden;
+  background-color: #1E1E1C;
+}
+
+.horizontal-body {
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title-horizontal {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Sidebar inferior */
+.lower-sidebar-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ad-service-card {
+  padding: 20px 18px;
+  background-color: #EEF2F6;
+  border-left: 4px solid var(--color-copa-blue);
+}
+
+.ad-service-headline {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-ink);
+  margin: 4px 0 8px;
+}
+
+.ad-service-note {
+  font-size: 13px;
+  color: var(--color-ink-soft);
+  margin-bottom: 12px;
+}
+
+.title-compact {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   FRANJA FINAL (NOTICIAS 11 Y 12)
+   ========================================================================== */
+.closing-two-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.closing-media {
+  height: 155px;
+  overflow: hidden;
+  background-color: #1E1E1C;
+}
+
+.closing-body {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.news-closing-card .horizontal-flex {
+  grid-template-columns: 200px 1fr;
+}
+
+/* ==========================================================================
+   MODAL DE LECTURA DE NOTICIA
+   ========================================================================== */
+.article-modal[hidden] {
+  display: none;
+}
+
+.article-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.article-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(17, 17, 17, 0.72);
+}
+
+.article-modal-dialog {
+  position: relative;
+  z-index: 2;
+  background-color: var(--color-white);
+  width: 100%;
+  max-width: 720px;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 28px 32px;
+  border-top: 4px solid var(--color-press-red);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: transparent;
+  border: 1px solid var(--color-rule);
+  width: 32px;
+  height: 32px;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--color-ink);
+}
+
+.modal-close-btn:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.modal-headline {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.08;
+  margin-bottom: 10px;
+}
+
+.modal-subhead {
+  font-size: 16px;
+  color: var(--color-ink-soft);
+  margin-bottom: 10px;
+}
+
+.modal-byline {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-ink-muted);
+  border-bottom: 1px solid var(--color-rule);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.modal-image-wrap {
+  margin-bottom: 18px;
+}
+
+.modal-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+}
+
+.modal-prose p {
+  font-size: 15px;
+  line-height: 1.62;
+  color: #222220;
+  margin-bottom: 14px;
+}
+
+/* ==========================================================================
+   FOOTER COMPLETO DE MEDIO DE COMUNICACIÓN (7 SECCIONES + REDES + DERECHOS)
+   ========================================================================== */
+.site-footer {
+  background-color: #111111;
+  color: #D6D6D0;
+  padding: 40px 0 28px;
+  border-top: 4px solid var(--color-press-red);
+}
+
+.footer-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 28px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--color-rule-dark);
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  max-width: 440px;
+}
+
+.footer-tagline {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #9A9A93;
+  line-height: 1.5;
+}
+
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.footer-social-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #8E8E87;
+}
+
+.social-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background-color: #1C1C1A;
+  border: 1px solid var(--color-rule-dark);
+  font-size: 12px;
+  font-weight: 600;
+  color: #EDEDEA;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.social-icon-link:hover {
+  background-color: var(--color-press-red);
+  border-color: var(--color-press-red);
+}
+
+.social-icon-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* 7 Secciones Divididas */
+.footer-sections-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 18px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--color-rule-dark);
+}
+
+.footer-col-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-white);
+  margin-bottom: 10px;
+  border-left: 2px solid var(--color-press-red);
+  padding-left: 7px;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-col li a {
+  font-size: 12px;
+  color: #9F9F98;
+  transition: color 0.15s ease;
+}
+
+.footer-col li a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+/* Fila Legal y Copyright */
+.footer-legal-bar {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.legal-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: #B8B8B0;
+}
+
+.legal-link:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+.copyright-block p {
+  font-size: 12px;
+  color: #8E8E87;
+}
+
+.copyright-sub {
+  font-size: 11px !important;
+  color: #6B6B65 !important;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   RESPONSIVE TABLET Y MÓVIL
+   ========================================================================== */
+@media (max-width: 1080px) {
+  .frontpage-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-lead {
+    grid-column: 1 / -1;
+  }
+
+  .mid-asymmetric-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-feature-wide {
+    grid-column: 1 / -1;
+  }
+
+  .lower-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-sections-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .edition-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .edition-date {
+    align-items: flex-start;
+  }
+
+  .ad-leaderboard-body,
+  .ad-infeed-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .ad-thumb-wide,
+  .ad-infeed-img {
+    width: 100%;
+    height: 90px;
+  }
+
+  .frontpage-grid,
+  .mid-asymmetric-grid,
+  .closing-two-grid,
+  .spotlight-flex,
+  .horizontal-flex,
+  .news-closing-card .horizontal-flex {
+    grid-template-columns: 1fr;
+  }
+
+  .horizontal-media,
+  .closing-media {
+    height: 190px;
+  }
+
+  .footer-socials {
+    align-items: flex-start;
+  }
+
+  .footer-sections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
