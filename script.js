@@ -147,6 +147,50 @@ const STORIES = {
       'Durante las tandas libres de este viernes, Franco Colapinto cumplió con el programa completo de evaluación aerodinámica y tandas largas con tanque lleno.',
       'El corredor argentino destacó la estabilidad del tren delantero en curvas de media velocidad y se mostró optimista de cara a la sesión clasificatoria.'
     ]
+  },
+  13: {
+    section: 'FÚTBOL · LIGA PROFESIONAL',
+    title: 'Vélez sostiene la cima en Liniers tras un triunfo clave que lo acerca al título',
+    subtitle: 'El Fortín sacó tres puntos de oro ante Huracán con un Amalfitani colmado y depende de sí mismo en el cierre.',
+    meta: 'Liniers, CABA · Hace 3 h',
+    img: 'assets/news-velez.jpg',
+    paragraphs: [
+      'En una tarde eléctrica en el Estadio José Amalfitani, Vélez Sarsfield defendió el liderazgo de la Liga Profesional con un trabajado 1-0 frente a Huracán.',
+      'La presión alta tras pérdida y la seguridad en el juego aéreo permitieron al conjunto de Liniers sostener la ventaja mínima y sacarle tres puntos de distancia a su escolta.'
+    ]
+  },
+  14: {
+    section: 'COPA ARGENTINA',
+    title: 'El Kempes recibirá una semifinal vibrante con ambas hinchadas en Córdoba',
+    subtitle: 'La organización confirmó el operativo policial y el reparto de cabeceras para definir al primer finalista federal.',
+    meta: 'Córdoba · Hace 4 h',
+    img: 'assets/news-kempes.jpg',
+    paragraphs: [
+      'El Estadio Mario Alberto Kempes volverá a ser escenario de una definición apasionante por Copa Argentina, con más de cincuenta mil espectadores distribuidos entre ambas parcialidades.',
+      'Las puertas se abrirán tres horas antes del pitazo inicial bajo un operativo coordinado en los principales accesos de la capital cordobesa.'
+    ]
+  },
+  15: {
+    section: 'FÚTBOL INTERNACIONAL · CHAMPIONS',
+    title: 'Real Madrid y Manchester City chocan en una noche decisiva en el Bernabéu',
+    subtitle: 'El cruce de gigantes europeos pone en juego el liderazgo de la fase y enfrenta a dos máximos candidatos al trofeo.',
+    meta: 'Madrid, España · Hace 5 h',
+    img: 'assets/news-champions.jpg',
+    paragraphs: [
+      'El Santiago Bernabéu se prepara para otro capítulo de alto voltaje entre Real Madrid y Manchester City por la UEFA Champions League.',
+      'Con estilos opuestos y figuras desequilibrantes en ambos planteles, el partido promete ritmo intenso desde el primer cuarto de hora.'
+    ]
+  },
+  16: {
+    section: 'FÚTBOL INTERNACIONAL · SERIE A',
+    title: 'Lautaro Martínez lidera el ataque del Inter en San Siro para defender la punta',
+    subtitle: 'El delantero argentino suma seis goles en sus últimos cinco partidos y encabeza la ilusión nerazzurra en Italia.',
+    meta: 'Milán, Italia · Hace 5 h',
+    img: 'assets/news-seriea.jpg',
+    paragraphs: [
+      'En gran momento goleador, Lautaro Martínez volverá a ser la referencia ofensiva del Inter en el Estadio Giuseppe Meazza ante un rival directo por puestos europeos.',
+      'El capitán albiceleste atraviesa una racha implacable dentro del área y busca estirar su ventaja en la tabla de máximos artilleros del Calcio.'
+    ]
   }
 };
 
@@ -226,14 +270,6 @@ function initArticleModal() {
       e.preventDefault();
       const card = link.closest('.news-card');
       const id = card ? card.getAttribute('data-story') : null;
-      if (id) openStory(id);
-    });
-  });
-
-  document.querySelectorAll('.footer-story-trigger[data-story]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const id = link.getAttribute('data-story');
       if (id) openStory(id);
     });
   });
