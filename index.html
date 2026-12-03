@@ -77,24 +77,40 @@
     <section class="container section-frontpage" aria-label="Portada de noticias">
       <div class="frontpage-grid">
 
-        <!-- COLUMNA PRINCIPAL: NOTICIA 1 (GRANDE PRINCIPAL) -->
-        <article class="news-card news-lead" data-story="1">
-          <a href="#nota-1" class="news-link">
-            <div class="news-media media-lead">
-              <img src="assets/news-seleccion.jpg" alt="Selección Argentina jugando en estadio nocturno" class="news-img img-top-focus">
-            </div>
-            <div class="news-body">
-              <span class="news-section-tag">SELECCIÓN ARGENTINA</span>
-              <h1 class="news-title title-lead">
-                Scaloni prueba un tridente inédito en Ezeiza para cerrar el año invicto ante su gente en el Monumental
-              </h1>
-              <p class="news-subtitle subtitle-lead">
-                El cuerpo técnico ensayó con Julián Álvarez, Lautaro Martínez y Lionel Messi juntos desde el arranque en el último entrenamiento previo a la doble jornada.
-              </p>
-              <span class="news-meta">Por Redacción prompi · Hace 18 min</span>
+        <!-- COLUMNA PRINCIPAL: NOTICIA 1 (GRANDE PRINCIPAL) + ANUNCIO DE RELLENO -->
+        <div class="frontpage-lead-col">
+          <article class="news-card news-lead" data-story="1">
+            <a href="#nota-1" class="news-link">
+              <div class="news-media media-lead">
+                <img src="assets/news-seleccion.jpg" alt="Selección Argentina jugando en estadio nocturno" class="news-img img-top-focus">
+              </div>
+              <div class="news-body">
+                <span class="news-section-tag">SELECCIÓN ARGENTINA</span>
+                <h1 class="news-title title-lead">
+                  Scaloni prueba un tridente inédito en Ezeiza para cerrar el año invicto ante su gente en el Monumental
+                </h1>
+                <p class="news-subtitle subtitle-lead">
+                  El cuerpo técnico ensayó con Julián Álvarez, Lautaro Martínez y Lionel Messi juntos desde el arranque en el último entrenamiento previo a la doble jornada.
+                </p>
+                <span class="news-meta">Por Redacción prompi · Hace 18 min</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Anuncio debajo de Noticia Principal -->
+          <a href="https://www.nike.com.ar/running" target="_blank" rel="noopener sponsored" class="ad-banner ad-lead-fill" aria-label="Publicidad externa: Zapatillas Running Pro">
+            <span class="ad-tag">PUBLICIDAD</span>
+            <div class="ad-lead-fill-inner">
+              <img src="assets/ad-shoe.jpg" alt="Zapatillas deportivas de entrenamiento" class="ad-lead-fill-img">
+              <div class="ad-lead-fill-copy">
+                <span class="ad-brand">CALZADO DE ENTRENAMIENTO · EDICIÓN 2026</span>
+                <strong class="ad-lead-fill-title">Máxima amortiguación y tracción en cada entrenamiento de pretemporada.</strong>
+                <p class="ad-lead-fill-desc">Conocé la nueva línea de alto rendimiento diseñada para asfalto y pista.</p>
+                <span class="ad-cta-link">Ver especificaciones &rarr;</span>
+              </div>
             </div>
           </a>
-        </article>
+        </div>
 
         <!-- COLUMNA CENTRAL: NOTICIA 2 Y NOTICIA 3 (SECUNDARIAS DESTACADAS) -->
         <div class="frontpage-secondary-col">
@@ -302,6 +318,17 @@
               <span class="ad-cta-box">Conocer servicio &rarr;</span>
             </div>
           </a>
+
+          <!-- Anuncio Lateral 1B (Para completar columna derecha sin huecos) -->
+          <a href="https://www.lacaja.com.ar/seguros-auto" target="_blank" rel="noopener sponsored" class="ad-banner ad-sidebar-fill" aria-label="Publicidad externa: Cobertura Automotor">
+            <span class="ad-tag">PUBLICIDAD</span>
+            <div class="ad-sidebar-fill-body">
+              <span class="ad-brand">SEGURO AUTOMOTOR 24/7</span>
+              <strong class="ad-service-headline">Protegé tu vehículo con asistencia mecánica en todo el país</strong>
+              <p class="ad-service-note">Consultá coberturas contra granizo, robo y cristales directamente en el portal oficial.</p>
+              <span class="ad-cta-link">Cotizar en sitio oficial &rarr;</span>
+            </div>
+          </a>
         </aside>
 
       </div>
@@ -489,6 +516,17 @@
               </div>
             </a>
           </article>
+
+          <!-- Anuncio Lateral 3 (Completa columna inferior derecha sin huecos) -->
+          <a href="https://www.aerolineas.com.ar/" target="_blank" rel="noopener sponsored" class="ad-banner ad-lower-fill" aria-label="Publicidad externa: Vuelos Nacionales">
+            <span class="ad-tag">PUBLICIDAD</span>
+            <div class="ad-lower-fill-body">
+              <span class="ad-service-kicker">VUELOS POR ARGENTINA</span>
+              <strong class="ad-service-title">Seguí a tu club de visitante en Córdoba, Mendoza o Tucumán</strong>
+              <p class="ad-service-desc">Tramos directos diarios desde Aeroparque y Ezeiza con equipaje incluido.</p>
+              <span class="ad-cta-box">Ver rutas disponibles &rarr;</span>
+            </div>
+          </a>
         </aside>
 
       </div>
